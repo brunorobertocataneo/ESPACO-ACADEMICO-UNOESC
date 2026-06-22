@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espaço Acadêmico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Página inicial">
+      <span class="brand-symbol" aria-hidden="true">◢</span>
+      <span>educare</span>
+    </a>
+
+    <div class="menu-wrapper">
+      <button class="menu-button" id="menuButton" type="button"
+        aria-expanded="false" aria-controls="dropdownMenu">
+        <span>Menu acadêmico</span>
+        <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+
+      <nav class="dropdown-menu" id="dropdownMenu" aria-label="Menu acadêmico" hidden>
+        <section class="menu-column">
+          <button class="column-header" type="button" aria-expanded="true">
+            <span class="column-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></svg>
+            </span>
+            <span>Aula</span>
+            <span class="arrow" aria-hidden="true"></span>
+          </button>
+          <div class="column-content">
+            <ul>
+              <li><a href="#">Estágio</a></li>
+              <li><a href="#">Avaliação institucional</a></li>
+              <li><a href="#">Atividades complementares</a></li>
+              <li><a href="#">Optativos/Eletivos</a></li>
+              <li><a href="#">Integralização</a></li>
+              <li><a href="#">Quadro de horários</a></li>
+              <li><a href="#">Notas e frequências</a></li>
+              <li><a href="#">Documentos digitais</a></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="menu-column">
+          <button class="column-header" type="button" aria-expanded="true">
+            <span class="column-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/></svg>
+            </span>
+            <span>Matrícula</span>
+            <span class="arrow" aria-hidden="true"></span>
+          </button>
+          <div class="column-content">
+            <ul>
+              <li><a href="#">Matrícula/Rematrícula</a></li>
+              <li><a href="#">Ajuste de matrícula</a></li>
+              <li><a href="#">Histórico de matrícula</a></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="menu-column">
+          <button class="column-header" type="button" aria-expanded="true">
+            <span class="column-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="13" rx="2"/><path d="M2.5 10h19M16 15h2"/></svg>
+            </span>
+            <span>Financeiro</span>
+            <span class="arrow" aria-hidden="true"></span>
+          </button>
+          <div class="column-content">
+            <ul>
+              <li><a href="#">Demonstrativo IRPF</a></li>
+              <li><a href="#">Débitos</a></li>
+              <li><a href="#">Quitação anual</a></li>
+              <li><a href="#">Situação financeira</a></li>
+              <li><a href="#">Negociação</a></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="menu-column">
+          <button class="column-header" type="button" aria-expanded="true">
+            <span class="column-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </span>
+            <span>Outros Serviços</span>
+            <span class="arrow" aria-hidden="true"></span>
+          </button>
+          <div class="column-content">
+            <ul>
+              <li><a href="#">Ocorrências</a></li>
+              <li><a href="#">Recursos de informática</a></li>
+              <li><a href="#">Pedido de bolsa</a></li>
+              <li><a href="#">Serviços on-line</a></li>
+              <li><a href="#">Troca de senha</a></li>
+            </ul>
+          </div>
+        </section>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <p class="eyebrow">Área do aluno</p>
+    <h1>Espaço Acadêmico</h1>
+    <p>Acesse pelo menu as informações acadêmicas, financeiras e os serviços disponíveis.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
