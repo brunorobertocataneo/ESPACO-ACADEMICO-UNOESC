@@ -34,8 +34,14 @@ document.addEventListener("click", (event) => {
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") {
-    closeMenu();
+  if (event.key !== "Escape" || dropdownMenu.hidden) {
+    return;
+  }
+
+  const focusWasInMenu = dropdownMenu.contains(document.activeElement);
+  closeMenu();
+
+  if (focusWasInMenu) {
     menuButton.focus();
   }
 });
