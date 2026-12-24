@@ -4,7 +4,7 @@ Página web para organizar links e recursos acadêmicos em um só lugar.
 
 ## O que você encontra
 
-- Menu com navegação por links.
+- Menu com links de demonstração. Os itens usam `href="#"` até receberem os endereços dos serviços.
 - Seções expansíveis para consultar os conteúdos da página.
 
 ## Executar localmente
@@ -16,3 +16,7 @@ Baixe ou clone o repositório e sirva a pasta raiz com um servidor estático. Co
 - [`index.html`](index.html)
 - [`style.css`](style.css)
 - [`script.js`](script.js)
+
+## Testes do menu
+
+Na raiz do projeto, com Node.js 20 ou superior, execute `node --test tests/menu.test.cjs`. O teste usa um DOM simulado e verifica a expansão das seções, o fechamento do menu e o retorno de foco ao usar Escape.
