@@ -20,6 +20,21 @@ body {
 
 button, a { font: inherit; }
 
+.skip-link {
+  position: fixed;
+  z-index: 20;
+  top: .75rem;
+  left: .75rem;
+  padding: .75rem 1rem;
+  color: var(--blue-dark);
+  background: var(--white);
+  border: 2px solid var(--blue-dark);
+  border-radius: 6px;
+  transform: translateY(calc(-100% - .75rem));
+}
+
+.skip-link:focus { transform: none; }
+
 .topbar {
   position: relative;
   z-index: 10;
