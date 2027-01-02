@@ -33,6 +33,12 @@ document.addEventListener("click", (event) => {
   }
 });
 
+document.addEventListener("focusin", (event) => {
+  if (!dropdownMenu.hidden && event.target !== menuButton && !dropdownMenu.contains(event.target)) {
+    closeMenu();
+  }
+});
+
 document.addEventListener("keydown", (event) => {
   if (event.key !== "Escape" || dropdownMenu.hidden) {
     return;
